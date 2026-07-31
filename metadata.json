@@ -1,0 +1,6 @@
+{
+  "name": "எங்கள் வீட்டின் ஹீரோ",
+  "description": "அப்பாவின் 50வது பிறந்தநாள் சிறப்பு வலைத்தளம்",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
